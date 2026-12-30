@@ -544,5 +544,9 @@ Solved by clearing iptables and restarting docker service
 
 ### Firewall
 
+If a container times out when it connects to a service on the host, such as MySQL, see
+[Docker containers blocked by CSF](docker-csf-firewall.md). Each Compose project has its
+own subnet (172.18.0.0, 172.19.0.0, ...), and each one needs its own firewall rule.
+
 On a machine I have two Docker networks 172.17.0.0 and 172.18.0.0 (bridge).  
 Found a script related [csf_docker.sh](https://raw.githubusercontent.com/sensson/puppet-csf/master/templates/csf_docker.sh)

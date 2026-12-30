@@ -8,6 +8,7 @@
 *   [Dockerfile: Flutter + Golang](dockerfile-flutter-golang.md)
 *   [Docker Registry](docker-registry.md)
 *   [Docker Mail Server](docker-mail.md)
+*   [Docker and the CSF Firewall](docker-csf-firewall.md)
 *   [SvelteKit and Docker](sveltekit-docker.md)
 *   [MySQL on Docker](mysql.md)
 *   [MinIO](minio.md)
